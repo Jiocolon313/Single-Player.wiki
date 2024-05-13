@@ -15,7 +15,7 @@ How wide are standard doorways?
 
 What is the height and width of standard cover?
 
-No cover in my map
+No cover is used in my map
 
 How tall is a standard jump up?
 
