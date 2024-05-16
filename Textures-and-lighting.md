@@ -1,6 +1,6 @@
 # Textures
 
-When it came to texturing I wanted to keep the overall theme of this 
+When it came to texturing I wanted to keep the overall theme of my map was to represent a old abandon castle, and under its eerie walls laid the corpses of its previous knights and its people. I mainly stuck to the WADS I had found linked in my credits page. But I also used some of the pallets given by quake as well to give some textures to the catacombs part of the map I had built to give it that dark and mysterious creepy look 
 
 ## Lighting
 
