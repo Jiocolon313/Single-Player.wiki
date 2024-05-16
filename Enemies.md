@@ -19,3 +19,11 @@ Link:https://quake.fandom.com/wiki/Knight
 With its strong armor and relentless attacks the death knight is a enemy type that would work well as a small boss in the end of my game, giving the player a hard time with its more brutal strikes and fast off hand attacks the death knight is a formidable enemy.
 
 Link:https://quake.fandom.com/wiki/Death_Knight_(Q1)
+
+### Scrags
+
+![Scrag PNG](https://github.com/Jiocolon313/Single-Player/assets/91509576/37b39413-50bc-4f78-bee5-4ffe28c762a3)
+
+Agile and easily provoke nature this monster is known for its infuriating fighting As scrags stick to air combat firing ranged poison at you. alone a scrag can be weak but in groups of 2-4 they can be quite a hand full.
+
+Link:https://quake.fandom.com/wiki/Scrag
