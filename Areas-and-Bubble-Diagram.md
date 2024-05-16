@@ -2,7 +2,7 @@
 
 ## Diagram
 
-##Enemy type:
+## Enemy type:
 
 Below is a link to Enemy Architypes in my level
 
